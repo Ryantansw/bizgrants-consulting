@@ -2,11 +2,24 @@
 
 > Singapore workforce transformation and grant advisory for SME and corporate employers, covering the Career Conversion Programme (CCP), WDG(JR+) job redesign funding, and SkillsFuture schemes, managed end to end. Founded 2023. Legal name BizGrants Consulting Pte. Ltd. Office at 60 Paya Lebar Road, #06-28, Paya Lebar Square, Singapore 409051. An independent consultancy, not a government agency. HuntSales and CalendarSync are brands of BizGrants Consulting Pte. Ltd.
 
+## Key facts (as at 1 December 2026)
+
+All funding is subject to eligibility and approval by the administering agency.
+
+- **SWDA**: the Skills and Workforce Development Agency was established on 1 July 2026 by merging SkillsFuture Singapore (SSG) and Workforce Singapore (WSG). It is overseen jointly by the Ministry of Manpower and the Ministry of Education, and runs CCP, WDG(JR+) and SFEC. Source page: https://bizgrants.consulting/blog/swda-singapore/
+- **CCP**: the Career Conversion Programme gives employers 70% salary support during on-the-job training, or 90% for workers aged 40 and above or long-term unemployed, within caps. Source page: https://bizgrants.consulting/wsg-career-conversion-programme/
+- **WDG(JR+)**: the SkillsFuture Workforce Development Grant (Job Redesign+), launched March 2026, funds job redesign at 70% for SMEs and 50% for non-SMEs, capped at S$150,000 per enterprise. It replaced the PSG job redesign track (PSG-JR), which closed on 31 December 2025. Source page: https://bizgrants.consulting/blog/wdg-job-redesign-grant/
+- **SFEC**: the original SkillsFuture Enterprise Credit expired on 30 November 2026 and unused credit was forfeited. From 1 December 2026, SFEC (Enhanced), run by SWDA, gives eligible employers a fresh S$10,000 credit to offset out-of-pocket costs on eligible workforce transformation programmes. Source page: https://bizgrants.consulting/blog/skillsfuture-enterprise-credit-expiry/
+- **EDGE Grant**: Enterprise Singapore's EDGE Grant replaced the Productivity Solutions Grant (PSG), Enterprise Development Grant (EDG) and Market Readiness Assistance (MRA), which ceased on 29 September 2026. EDGE opened on 30 September 2026, with up to S$100,000 in total support a year. Source page: https://bizgrants.consulting/blog/edge-grant-singapore/
+- **Grants open to SMEs now**: CCP, WDG(JR+), SFEC (Enhanced), the EDGE Grant, the Company Training Committee (CTC) Grant and, for AI projects, the Enterprise Compute Initiative. The Enterprise Financing Scheme is financing, not a grant. Source page: https://bizgrants.consulting/blog/singapore-government-grants-for-smes/
+
 ## Glossary
 
 - **CCP**, Career Conversion Programme: Skills and Workforce Development Agency funding that supports employers to hire or reskill mid-career workers (Singapore Citizens and PRs) into new or redesigned roles, with structured on-the-job training (OJT).
-- **SWDA**, Skills and Workforce Development Agency (formerly Workforce Singapore): the statutory board administering CCP, Job Redesign Grants, and related employment-support schemes.
-- **JRG**, Job Redesign Grant: funding to redesign existing roles for productivity, transformation, or technology adoption.
+- **SWDA**, Skills and Workforce Development Agency: the statutory board formed on 1 July 2026 by merging Workforce Singapore (WSG) and SkillsFuture Singapore (SSG). It administers CCP, WDG(JR+), SFEC and related schemes.
+- **Job Redesign Grant**: an informal name for job redesign funding. The PSG job redesign track (PSG-JR) closed on 31 December 2025; job redesign is now funded through WDG(JR+).
+- **SFEC (Enhanced)**: the SkillsFuture Enterprise Credit from 1 December 2026, run by SWDA, giving eligible employers a fresh S$10,000 credit. The original SFEC expired on 30 November 2026.
+- **EDGE Grant**: Enterprise Singapore's single business grant from 30 September 2026, replacing PSG, EDG and MRA.
 - **SkillsFuture**, Singapore's national upskilling movement; SkillsFuture-supported funding underpins many CCPs and reskilling initiatives.
 - **OJT**, On-the-Job Training: structured, supervised training delivered as part of an employee's day-to-day work, central to every CCP application.
 - **WDG(JR+)**, SkillsFuture Workforce Development Grant (Job Redesign+): a Skills and Workforce Development Agency grant under the Enterprise Workforce Transformation Package (EWTP) that funds job-redesign consultancy, manager-capability building, and HR technology (funds the job). It complements CCP (which funds the person's salary while reskilling).
@@ -32,7 +45,7 @@ BizGrants Consulting Pte. Ltd. also builds software for Singapore businesses. Bo
 ## Services
 
 - [Services hub](https://bizgrants.consulting/services/): Three pillars: CCP salary support, WDG(JR+) job redesign and AI Transformation
-- [Career Conversion Programme](https://bizgrants.consulting/services/career-conversion-programme/): CCP by SWDA (formerly WSG), 70% or 90% salary support for new hires and existing staff, with pathway checks, applications and claims
+- [Career Conversion Programme](https://bizgrants.consulting/services/career-conversion-programme/): CCP by SWDA (formerly Workforce Singapore), 70% or 90% salary support for new hires and existing staff, with pathway checks, applications and claims
 - [WDG(JR+) job redesign](https://bizgrants.consulting/services/wdg-job-redesign/): Workforce Development Grant (WDG) job redesign, 70% funded for SMEs (50% non-SMEs), capped at $150,000 per enterprise, with redesigned staff invited to apply for CCP
 - [AI Transformation](https://bizgrants.consulting/services/ai-transformation/): AI grant route for SMEs, AI and automation funded under WDG(JR+) Scope 3, paired with job redesign, built by our tech team
 - [AI use case library](https://bizgrants.consulting/services/ai-transformation/use-cases/): 47 AI use cases for Singapore SMEs by function and industry, plus 22 step-by-step workflows showing what the AI does, where your team approves, and the value at each step
@@ -94,7 +107,7 @@ BizGrants Consulting Pte. Ltd. also builds software for Singapore businesses. Bo
 - [CCP for Sustainability roles](https://bizgrants.consulting/ccp-sustainability/): Role design and OJT examples for sustainability/ESG roles
 - [CCP for Healthcare roles](https://bizgrants.consulting/ccp-healthcare/): Role design and OJT examples for clinical, allied health, and healthcare admin roles in Singapore
 - [CCP for Manufacturing roles](https://bizgrants.consulting/ccp-manufacturing/): Role design and OJT examples for automation, robotics, IoT, precision engineering, and production roles in Singapore
-- [CCP for Overseas Market roles](https://bizgrants.consulting/ccp-overseas-markets/): Role design and OJT examples for regional and international market-expansion roles, and how the pathway pairs with the MRA grant
+- [CCP for Overseas Market roles](https://bizgrants.consulting/ccp-overseas-markets/): Role design and OJT examples for regional and international market-expansion roles, and how the pathway pairs with the EDGE Grant's internationalisation support (EDGE replaced MRA on 30 September 2026)
 - [CCP for Retail roles](https://bizgrants.consulting/ccp-retail/): Role design and OJT examples for retail operations, e-commerce, and omni-channel conversions in Singapore
 - [CCP for F&B roles](https://bizgrants.consulting/ccp-fnb/): How Singapore F&B employers use CCP pathways and job redesign for service, kitchen, and operations conversions
 - [CCP for HR roles](https://bizgrants.consulting/ccp-hr/): Role design and OJT examples for growth HR conversions, from HR admin to business partnering, people analytics, and HR tech
@@ -104,7 +117,7 @@ BizGrants Consulting Pte. Ltd. also builds software for Singapore businesses. Bo
 - [CCP for Infocomm & Tech roles](https://bizgrants.consulting/ccp-infocomm/): Role design and OJT examples for data and AI, software, cybersecurity, cloud, and digital sales conversions
 - [CCP for MICE & Events roles](https://bizgrants.consulting/ccp-mice/): Role design and OJT examples for events, conferences, exhibitions, and attractions conversions
 - [CCP for Logistics roles](https://bizgrants.consulting/ccp-logistics/): How Singapore logistics employers route conversions through CCP pathways as warehouses automate and supply chains digitalise
-- [Regional HQ Workforce Funding](https://bizgrants.consulting/regional-hq-workforce-funding/): How CCP, Job Redesign Grant, SFEC, and PSG/EDG layer to support Southeast Asian companies establishing a Singapore regional HQ
+- [Regional HQ Workforce Funding](https://bizgrants.consulting/regional-hq-workforce-funding/): How CCP, WDG(JR+), SFEC and the EDGE Grant layer to support Southeast Asian companies establishing a Singapore regional HQ
 
 ## Blog articles
 
@@ -114,14 +127,14 @@ BizGrants Consulting Pte. Ltd. also builds software for Singapore businesses. Bo
 - [CCP vs JGI vs SFEC](https://bizgrants.consulting/blog/ccp-vs-jgi-sfec/): Comparing CCP, Jobs Growth Incentive, and SFEC for employers
 - [CCP Reskilling Examples](https://bizgrants.consulting/blog/ccp-reskilling-examples/): Real Singapore reskilling use cases
 - [CCP Hiring Grants](https://bizgrants.consulting/blog/ccp-hiring-grants/): GRIT vs MCPP vs CCP, which programme fits SME hiring
-- [SkillsFuture Enterprise Credit Guide](https://bizgrants.consulting/blog/skillsfuture-enterprise-credit/): How the S$10,000 SFEC credit works for Singapore SMEs, eligibility, qualifying activities, and how to claim
-- [Productivity Solutions Grant Guide](https://bizgrants.consulting/blog/productivity-solutions-grant/): How PSG works for Singapore SMEs, IMDA pre-approved vendors, supported solution categories, and Business Grants Portal application flow
-- [Enterprise Development Grant Application Guide](https://bizgrants.consulting/blog/enterprise-development-grant/): How EDG works for Singapore SMEs across the three pillars (Core Capabilities, Innovation, Market Access), funding caps, and project scoping
+- [SkillsFuture Enterprise Credit Guide](https://bizgrants.consulting/blog/skillsfuture-enterprise-credit/): How SFEC (Enhanced) works from 1 December 2026, what changed from the original credit, eligibility, supported programmes, and layering with CCP and WDG(JR+)
+- [Productivity Solutions Grant Guide](https://bizgrants.consulting/blog/productivity-solutions-grant/): Legacy guide; PSG ceased on 29 September 2026 and was replaced by the EDGE Grant. How PSG worked for Singapore SMEs, IMDA pre-approved vendors, supported solution categories, and Business Grants Portal application flow
+- [Enterprise Development Grant Application Guide](https://bizgrants.consulting/blog/enterprise-development-grant/): Legacy guide; EDG ceased on 29 September 2026 and was replaced by the EDGE Grant. How EDG worked for Singapore SMEs across the three pillars (Core Capabilities, Innovation, Market Access), funding caps, and project scoping
 - [MCPP vs CCP](https://bizgrants.consulting/blog/mcpp-vs-ccp/): Comparison of Mid-Career Pathways Programme and Career Conversion Programme for Singapore employers, with a decision framework and sequencing pattern
-- [Market Readiness Assistance (MRA) Grant](https://bizgrants.consulting/blog/market-readiness-assistance-grant/): How the EnterpriseSG MRA grant supports Singapore SMEs expanding overseas, its three activity categories, funding and eligibility, and how it complements the Overseas Markets CCP pathway
-- [Company Training Committee (CTC) Grant](https://bizgrants.consulting/blog/company-training-committee-grant/): How the NTUC/e2i CTC Grant helps Singapore companies fund business transformation and worker upskilling, and how it layers with CCP, SFEC, and PSG
+- [Market Readiness Assistance (MRA) Grant](https://bizgrants.consulting/blog/market-readiness-assistance-grant/): Legacy guide; MRA ceased on 29 September 2026 and was replaced by the EDGE Grant. How the EnterpriseSG MRA grant supported Singapore SMEs expanding overseas, its three activity categories, funding and eligibility, and how it complements the Overseas Markets CCP pathway
+- [Company Training Committee (CTC) Grant](https://bizgrants.consulting/blog/company-training-committee-grant/): How the NTUC/e2i CTC Grant helps Singapore companies fund business transformation and worker upskilling, and how it layers with CCP, SFEC and the EDGE Grant
 - [Enterprise Financing Scheme (EFS)](https://bizgrants.consulting/blog/enterprise-financing-scheme/): How the EnterpriseSG EFS provides government risk-shared financing (loans, not grants) for Singapore SMEs, its loan products, and how it differs from grant support
-- [Singapore Government Grants for SMEs](https://bizgrants.consulting/blog/singapore-government-grants-for-smes/): A comparison hub of CCP, JRG, SFEC, PSG, EDG, MRA, CTC, and EFS with a decision framework for which scheme fits which need
+- [Singapore Government Grants for SMEs](https://bizgrants.consulting/blog/singapore-government-grants-for-smes/): The grants SMEs can apply for as at December 2026 (CCP, WDG(JR+), SFEC Enhanced, EDGE, CTC, Enterprise Compute Initiative), a timeline of what changed in 2026, and a decision framework
 - [Job Redesign Grant Singapore: Workforce Development Grant (JR+) Guide](https://bizgrants.consulting/blog/wdg-job-redesign-grant/): What the job redesign grant means now that PSG-JR has ended, and how the SkillsFuture Workforce Development Grant (Job Redesign+) under EWTP funds job redesign for Singapore employers, its three components, nett-fee model, eligibility, and how it stacks with CCP
 - [The Business Case for Job Redesign](https://bizgrants.consulting/blog/business-case-for-job-redesign/): Why Singapore employers need to redesign jobs now, covering AI, manpower cost, an ageing workforce, sustainability, and skills obsolescence, and how WDG(JR+) and CCP fund the change
 - [CTC Grant vs WDG(JR+)](https://bizgrants.consulting/blog/ctc-grant-vs-wdg-job-redesign/): How the NTUC Company Training Committee Grant and the SkillsFuture Workforce Development Grant (Job Redesign+) differ on cap, cash flow, governance and worker outcomes, and how to sequence both
@@ -131,8 +144,8 @@ BizGrants Consulting Pte. Ltd. also builds software for Singapore businesses. Bo
 - [How to choose an AI consultant in Singapore](https://bizgrants.consulting/blog/choose-ai-consultant-singapore/): A ten-point checklist, red flags and first-call questions for SMEs
 - [AI grants in Singapore](https://bizgrants.consulting/blog/ai-grants-singapore/): WDG(JR+), the EDGE Grant, the Enterprise Compute Initiative and the EIS AI tax deduction compared for SME AI projects
 - [EDGE Grant Singapore](https://bizgrants.consulting/blog/edge-grant-singapore/): What replaced EDG, PSG and MRA on 30 September 2026, support levels by activity, the S$100,000 annual cap and S$30,000 digital sub-cap, eligibility, and what stays with workforce grants
-- [SkillsFuture Enterprise Credit Expiry](https://bizgrants.consulting/blog/skillsfuture-enterprise-credit-expiry/): How SFEC batches expire, checking your balance and expiry date, and how the credit layers on top of grant co-funding
-- [SWDA Singapore](https://bizgrants.consulting/blog/swda-singapore/): What the Skills and Workforce Development Agency is, how it relates to Workforce Singapore and SkillsFuture Singapore, and the employer schemes it administers
+- [SkillsFuture Enterprise Credit Expiry](https://bizgrants.consulting/blog/skillsfuture-enterprise-credit-expiry/): The original SFEC expired on 30 November 2026 and unused credit was forfeited; what SFEC (Enhanced) offers from 1 December 2026 and what employers should do now
+- [SWDA Singapore](https://bizgrants.consulting/blog/swda-singapore/): What the Skills and Workforce Development Agency is, when it was formed (1 July 2026, merging SkillsFuture Singapore and Workforce Singapore), and the employer schemes it administers
 - [AI workforce transformation and job redesign](https://bizgrants.consulting/blog/ai-job-redesign-singapore/): How AI adoption changes the task mix inside roles, how to redesign jobs around it, and which schemes fund the redesign and reskilling
 - [Jobs Transformation Maps (JTM)](https://bizgrants.consulting/blog/jobs-transformation-maps/): What JTMs are, which sectors have them, and how to anchor CCP and WDG(JR+) submissions to a sector's map
 

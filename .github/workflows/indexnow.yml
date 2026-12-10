@@ -41,10 +41,10 @@ jobs:
           if [ "$ALL" = "true" ]; then
             grep -o '<loc>[^<]*</loc>' sitemap.xml | sed 's#</\?loc>##g' > urls.txt
           else
-            # Only real pages (folder/index.html); old *.html redirect stubs and the
-            # disallowed /jdreview/ tool are skipped.
+            # Only real pages (folder/index.html); old *.html redirect stubs, the
+            # disallowed /jdreview/ tool and the noindex /ryan/ name card are skipped.
             git diff --name-only "$BEFORE" "$GITHUB_SHA" -- '*index.html' \
-              | grep -v -e '^\.' -e '^jdreview/' \
+              | grep -v -e '^\.' -e '^jdreview/' -e '^ryan/' \
               | sed -E 's#(^|/)index\.html$#\1#; s#^#https://'"$HOST"'/#' > urls.txt || true
           fi
           sort -u urls.txt -o urls.txt

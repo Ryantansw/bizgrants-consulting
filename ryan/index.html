@@ -62,18 +62,18 @@
 
     main { width: 100%; display: flex; justify-content: center; }
 
-    /* The card: a button so click, tap, Enter and Space all flip it. */
+    /* The card: tap, swipe/drag, Enter and Space all flip it. */
     .card {
       display: block;
       width: min(100%, 760px);
       aspect-ratio: 1050 / 600;
-      padding: 0;
-      border: 0;
-      background: none;
-      cursor: pointer;
+      cursor: grab;
       perspective: 1600px;
-      font: inherit;
+      touch-action: pan-y;
+      user-select: none;
+      -webkit-user-select: none;
     }
+    .card.dragging { cursor: grabbing; }
     .card:focus { outline: none; }
     .card:focus-visible .inner { outline: 3px solid #f5b942; outline-offset: 6px; }
 
@@ -86,7 +86,6 @@
       transform-style: preserve-3d;
       transition: transform 0.7s cubic-bezier(0.3, 0.7, 0.2, 1);
     }
-    .card.is-flipped .inner { transform: rotateY(180deg); }
 
     .face {
       position: absolute;
@@ -104,7 +103,14 @@
         0 18px 40px -8px rgba(15, 30, 61, 0.32),
         0 40px 70px -30px rgba(15, 30, 61, 0.35);
     }
-    .face img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .face img { display: block; width: 100%; height: 100%; object-fit: cover; pointer-events: none; -webkit-user-drag: none; }
+
+    /* Clickable areas over HuntSales and CalendarSync on the back */
+    .hot { position: absolute; left: 68%; width: 24.4%; border-radius: 10px; }
+    .hot-hs { top: 39.6%; height: 20.4%; }
+    .hot-cs { top: 61%; height: 21%; }
+    .hot:hover, .hot:focus-visible { outline: 2px solid #3b5bdb; outline-offset: 2px; background: rgba(59, 91, 219, 0.06); }
+    .card:not(.is-flipped) .hot { pointer-events: none; }
     .back { transform: rotateY(180deg); }
 
     .hint {
@@ -190,21 +196,23 @@
 </head>
 <body>
   <main>
-    <button type="button" class="card" id="card" aria-label="Ryan Tan's name card, front side. Press to flip.">
+    <div class="card" id="card" role="group" tabindex="0" aria-label="Ryan Tan's name card, front side. Press Enter to flip.">
       <span class="inner">
         <span class="face front">
-          <img src="/images/card/ryan-tan-namecard-front.png" width="2100" height="1200"
+          <img src="/images/card/ryan-tan-namecard-front.png" width="2100" height="1200" draggable="false"
                alt="Ryan Tan, Founder, BizGrants Consulting and Career Development Consulting. T +65 9675 3242, E enquiries@bizgrants.consulting, W bizgrants.consulting. Grants. Training. Software. Helping Singapore SMEs hire, train and grow." />
         </span>
         <span class="face back">
-          <img src="/images/card/ryan-tan-namecard-back.png" width="2100" height="1200" loading="eager"
+          <img src="/images/card/ryan-tan-namecard-back.png" width="2100" height="1200" loading="eager" draggable="false"
                alt="What we do. Grant Consulting: funding for your hires and workforce, Career Conversion Programme, WDG, Job Redesign. Learning and People: corporate training and team building. Software as a Service: HuntSales and CalendarSync." />
+          <a class="hot hot-hs" href="https://huntsales.io" target="_blank" rel="noopener" tabindex="-1" aria-label="HuntSales, huntsales.io"></a>
+          <a class="hot hot-cs" href="https://calendarsync.app" target="_blank" rel="noopener" tabindex="-1" aria-label="CalendarSync, calendarsync.app"></a>
         </span>
       </span>
-    </button>
+    </div>
   </main>
 
-  <p class="hint" id="hint" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/></svg>Tap to flip</p>
+  <p class="hint" id="hint" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/></svg>Tap or swipe to flip</p>
 
   <a class="save" id="save" href="/ryan/ryan-tan.vcf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg>Save contact</a>
 
@@ -218,14 +226,73 @@
     (function () {
       var card = document.getElementById('card');
       var inner = card.querySelector('.inner');
+      var hots = card.querySelectorAll('.hot');
+      var angle = 0;
 
-      function flip() {
-        inner.classList.remove('peek');
-        var flipped = card.classList.toggle('is-flipped');
-        card.setAttribute('aria-label', "Ryan Tan's name card, " + (flipped ? 'back' : 'front') + ' side. Press to flip.');
+      // Rotate the card to an angle; animate unless it is following a finger.
+      function setAngle(a, animate) {
+        angle = a;
+        inner.style.transition = animate ? '' : 'none';
+        inner.style.transform = 'rotateY(' + a + 'deg)' + (drag && drag.moved ? ' scale(1.03)' : '');
+        var back = Math.abs(Math.round(a / 180)) % 2 === 1;
+        if (back !== card.classList.contains('is-flipped')) {
+          card.classList.toggle('is-flipped', back);
+          card.setAttribute('aria-label', "Ryan Tan's name card, " + (back ? 'back' : 'front') + ' side. Press Enter to flip.');
+          for (var i = 0; i < hots.length; i++) hots[i].tabIndex = back ? 0 : -1;
+        }
       }
-      card.addEventListener('click', flip);
-      document.getElementById('hint').addEventListener('click', flip);
+      function flip(dir) {
+        inner.classList.remove('peek');
+        setAngle(Math.round(angle / 180) * 180 + 180 * (dir || 1), true);
+      }
+
+      // Drag or swipe: the card turns with the pointer, then settles.
+      var drag = null, suppressClick = false;
+      card.addEventListener('pointerdown', function (e) {
+        if (e.button > 0) return;
+        inner.classList.remove('peek');
+        drag = { x: e.clientX, start: Math.round(angle / 180) * 180, w: card.getBoundingClientRect().width,
+                 moved: false, id: e.pointerId, lastX: e.clientX, lastT: e.timeStamp, v: 0 };
+      });
+      card.addEventListener('pointermove', function (e) {
+        if (!drag || e.pointerId !== drag.id) return;
+        var dx = e.clientX - drag.x;
+        if (!drag.moved) {
+          if (Math.abs(dx) < 8) return;
+          drag.moved = true;
+          card.classList.add('dragging');
+          try { card.setPointerCapture(e.pointerId); } catch (err) {}
+        }
+        var dt = e.timeStamp - drag.lastT;
+        if (dt > 0) drag.v = (e.clientX - drag.lastX) / dt;
+        drag.lastX = e.clientX; drag.lastT = e.timeStamp;
+        var delta = Math.max(-180, Math.min(180, dx / drag.w * 200));
+        setAngle(drag.start + delta, false);
+      });
+      function endDrag(e) {
+        if (!drag || e.pointerId !== drag.id) return;
+        var d = drag; drag = null;
+        card.classList.remove('dragging');
+        if (!d.moved) return;
+        suppressClick = true;
+        var delta = angle - d.start;
+        var flick = Math.abs(d.v) > 0.5 && (d.v > 0) === (delta > 0);
+        var target = (Math.abs(delta) > 70 || flick) ? d.start + (delta > 0 ? 180 : -180) : d.start;
+        setAngle(target, true);
+      }
+      card.addEventListener('pointerup', endDrag);
+      card.addEventListener('pointercancel', endDrag);
+
+      card.addEventListener('click', function (e) {
+        if (suppressClick) { suppressClick = false; e.preventDefault(); return; }
+        if (e.target.closest('a')) return;
+        flip(1);
+      });
+      card.addEventListener('keydown', function (e) {
+        if (e.target !== card) return;
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(1); }
+      });
+      document.getElementById('hint').addEventListener('click', function () { flip(1); });
 
       var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       if (!reduce) {

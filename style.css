@@ -1540,7 +1540,12 @@ footer .container { color: var(--on-dark); }
   contain: inline-size;
   margin: 0 0 var(--space-5);
 }
-.comparison-table th[scope="row"] { text-align: left; }
+.comparison-table,
+.grant-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.comparison-table th,
+.comparison-table td,
+.grant-table th,
+.grant-table td { padding: 0.5rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--rule); }
 
 /* ---------- Dated scheme-change notice on guides ---------- */
 .grant-update {
